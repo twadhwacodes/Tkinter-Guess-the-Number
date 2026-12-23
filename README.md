@@ -1,6 +1,7 @@
 <div align="center">
 
-![Guess the Number Banner](banner.png)
+<img width="1493" height="640" alt="b758cf1f-9cf9-46c4-b41a-4f205ef7a15d" src="https://github.com/user-attachments/assets/8bbea550-48a4-4136-8100-6ba5779d9ac6" />
+
 
 # 🎯 Guess the Number
 
@@ -23,3 +24,4 @@ A desktop GUI number-guessing game built with Python and **Tkinter**.
 git clone [https://github.com/twadhwacodes/Tkinter-Guess-the-Number.git](https://github.com/twadhwacodes/Tkinter-Guess-the-Number.git)
 cd Tkinter-Guess-the-Number
 python guess_game.py
+```
