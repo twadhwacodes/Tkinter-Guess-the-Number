@@ -26,3 +26,4 @@ A desktop GUI number-guessing game built with Python and **Tkinter**.
 git clone [https://github.com/twadhwacodes/Tkinter-Guess-the-Number.git](https://github.com/twadhwacodes/Tkinter-Guess-the-Number.git)
 cd Tkinter-Guess-the-Number
 python guess_game.py
+```
