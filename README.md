@@ -23,3 +23,4 @@ A desktop GUI number-guessing game built with Python and **Tkinter**.
 ## 🚀 How to Run
 ```bash
 python guess_game.py
+```
