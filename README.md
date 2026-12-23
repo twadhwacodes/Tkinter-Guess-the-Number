@@ -19,9 +19,10 @@ A desktop GUI number-guessing game built with Python and **Tkinter**.
 * **Input Safety:** Catches non-integer entries without crashing
 * **Replayability:** One-click **Reset** button to start a fresh round
 
+
 ## 🚀 How to Run
+
 ```bash
 git clone [https://github.com/twadhwacodes/Tkinter-Guess-the-Number.git](https://github.com/twadhwacodes/Tkinter-Guess-the-Number.git)
 cd Tkinter-Guess-the-Number
 python guess_game.py
-```
